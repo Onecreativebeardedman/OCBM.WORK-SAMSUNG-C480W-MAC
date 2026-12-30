@@ -1,4 +1,4 @@
-# Samsung C480W for Mac
+# OCBM.WORK – Samsung C480W for Mac
 
 **English** · [Deutsch](#deutsch) · A project by [OCBM.WORK](https://ocbm.work)
 
@@ -6,12 +6,20 @@ Print in colour and scan with the Samsung Xpress C480W on current macOS versions
 
 ![App window](docs/app-de.png)
 
+## Why this exists
+
+Hi, nice to have you here! My Samsung C480W still prints and scans perfectly well. Only the drivers became outdated, and suddenly it was no longer usable with my Mac. Throwing away a working printer for that? No thanks.
+
+I am surely not the only one who still has this printer and would like to keep using it. So I am sharing this solution with you, free of charge. I would like to keep developing it, so that our printers can stay in use for as long as toner is available for them.
+
+Does something not work, or do you have an idea? Just [write to me here](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues). You don't need to be a technician, and every report helps the next person.
+
 ## Install
 
 You need a Mac with an Apple chip and macOS 13 or later.
 
 1. Switch the printer on and connect it by USB.
-2. Download `Samsung-C480W-….pkg` from the [latest release](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/releases/latest) and open it.
+2. Download `Samsung-C480W-….pkg` from the [latest release](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/releases/latest) and open it.
 3. macOS blocks the file at first, because the package is not signed with a paid Apple developer certificate. Click “Done”, open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. Only do this if you downloaded the file from this page.
 4. Follow the installer. Afterwards you have the printer **Samsung C480W (USB)** and the app **Samsung C480W** for scanning.
 
@@ -27,7 +35,7 @@ Tested on one device, a C480W, with macOS 27.4 on a MacBook Air:
 | Scanning from the glass, PDF and JPG | tested | included, not tested |
 | Scanning from a feeder | not tested, the C480W has no feeder | included, not tested |
 
-Other C48x models such as C480, C480FN and C480FW may work, but are not tested. Reports are welcome as an [issue](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/issues).
+Other C48x models such as C480, C480FN and C480FW may work, but are not tested. Reports are welcome as an [issue](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues).
 
 For Wi-Fi, the Mac and the printer must be on the same network. Choose “Wi-Fi” in the app and enter the printer's IP address. The app scans through port 9400 and prints through port 9100.
 
@@ -49,6 +57,13 @@ scripts/test.sh         # tests without a device
 scripts/build-pkg.sh    # app and installer in dist/
 ```
 
+## About me
+
+I am the person behind OneCreativeBeardedMan, from the canton of Zug in Switzerland. I write books, make music and design. Under OCBM.WORK I develop tools that help with practical, everyday tasks. This project is one of them.
+
+- Software and tools: [ocbm.work](https://ocbm.work)
+- Books, music and design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
+
 ## Uninstall
 
 Delete the app from the Applications folder and remove the printer in **System Settings → Printers & Scanners**.
@@ -67,12 +82,20 @@ Ein Projekt von [OCBM.WORK](https://ocbm.work).
 
 Farbig drucken und scannen mit dem Samsung Xpress C480W auf aktuellen macOS-Versionen, ohne die alten Samsung-Treiber.
 
+### Warum es das gibt
+
+Hallo, schön, dass du da bist! Mein Samsung C480W druckt und scannt noch einwandfrei. Nur die Treiber sind veraltet, und plötzlich konnte ich ihn am Mac nicht mehr richtig benutzen. Deswegen einen funktionierenden Drucker wegwerfen? Nein, danke.
+
+Ich bin bestimmt nicht der Einzige, der diesen Drucker noch hat und ihn gern weiter benutzen möchte. Darum teile ich die Lösung kostenlos mit dir. Ich möchte sie weiterentwickeln, damit unsere Drucker so lange laufen, wie es noch Toner für sie gibt.
+
+Klappt etwas nicht, oder hast du eine Idee? [Schreib mir einfach hier](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues). Du musst dafür kein Technikprofi sein, und jede Rückmeldung hilft auch den Nächsten.
+
 ### Installieren
 
 Du brauchst einen Mac mit Apple-Chip und macOS 13 oder neuer.
 
 1. Schalte den Drucker ein und verbinde ihn per USB.
-2. Lade `Samsung-C480W-….pkg` aus der [neusten Version](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/releases/latest) und öffne die Datei.
+2. Lade `Samsung-C480W-….pkg` aus der [neusten Version](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/releases/latest) und öffne die Datei.
 3. macOS blockiert die Datei zuerst, weil das Paket nicht mit einem kostenpflichtigen Apple-Entwicklerzertifikat signiert ist. Klicke auf «Fertig», öffne **Systemeinstellungen → Datenschutz & Sicherheit**, scrolle nach unten und wähle **Dennoch öffnen**. Mach das nur, wenn du die Datei von dieser Seite geladen hast.
 4. Folge dem Installationsprogramm. Danach hast du den Drucker **Samsung C480W (USB)** und die App **Samsung C480W** zum Scannen.
 
@@ -88,9 +111,16 @@ Getestet an einem Gerät, einem C480W, mit macOS 27.4 auf einem MacBook Air:
 | Scannen vom Glas, PDF und JPG | getestet | eingebaut, nicht getestet |
 | Scannen über einen Einzug | nicht getestet, der C480W hat keinen Einzug | eingebaut, nicht getestet |
 
-Andere C48x-Modelle wie C480, C480FN und C480FW könnten funktionieren, sind aber nicht getestet. Rückmeldungen gern als [Issue](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/issues).
+Andere C48x-Modelle wie C480, C480FN und C480FW könnten funktionieren, sind aber nicht getestet. Rückmeldungen gern als [Issue](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues).
 
 Für WLAN müssen Mac und Drucker im selben Netz sein. Wähle in der App «WLAN» und gib die IP-Adresse des Druckers ein. Die App scannt über Port 9400 und druckt über Port 9100.
+
+### Über mich
+
+Ich bin der Mensch hinter OneCreativeBeardedMan, aus dem Kanton Zug in der Schweiz. Ich schreibe Bücher, mache Musik und gestalte. Unter OCBM.WORK entwickle ich Werkzeuge, die bei praktischen Aufgaben im Alltag helfen. Dieses Projekt ist eines davon.
+
+- Software und Werkzeuge: [ocbm.work](https://ocbm.work)
+- Bücher, Musik und Design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
 
 ### Entfernen
 
