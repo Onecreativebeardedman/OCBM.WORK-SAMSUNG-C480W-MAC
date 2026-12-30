@@ -1,0 +1,55 @@
+name: Report a device / Gerät melden
+description: Your printer or scanner works, or you would like to see it supported. / Dein Gerät läuft, oder du wünschst es dir.
+title: "Device: "
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you! English or German, both are fine. Please no serial numbers. / Danke! Deutsch oder Englisch, beides ist gut. Bitte keine Seriennummern."
+  - type: input
+    id: model
+    attributes:
+      label: Exact model / Genaues Modell
+      placeholder: Samsung Xpress C480FW
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Computer and system / Computer und System
+      placeholder: MacBook Air M3, macOS 27.4
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection / Verbindung
+      options: ["USB", "Wi-Fi / WLAN", "Network cable / Netzwerkkabel", "Not tested / Nicht getestet"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works with our app? / Was läuft mit unserer App?
+      options:
+        - label: Printing in black and white / Drucken in Schwarzweiss
+        - label: Printing in colour / Drucken in Farbe
+        - label: Scanning from the glass / Scannen vom Glas
+        - label: Scanning from the feeder / Scannen über den Einzug
+        - label: Not tried yet, I would like support for it / Noch nicht probiert, ich wünsche mir Unterstützung
+  - type: textarea
+    id: info
+    attributes:
+      label: What the device reports / Was das Gerät meldet
+      description: "Optional, Mac and USB only: `lpinfo -l --include-schemes usb -v | sed -E 's/(serial=|SERN:)[^;&]*/\\1XXX/g'`"
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? / Noch etwas?
+  - type: checkboxes
+    id: tester
+    attributes:
+      label: Help / Mithilfe
+      options:
+        - label: I would test new versions with this device / Ich würde neue Versionen mit diesem Gerät testen

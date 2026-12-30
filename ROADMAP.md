@@ -52,8 +52,19 @@ The goal is one app for everything, like the old Samsung software, only better. 
 - [ ] Reliable everyday solutions for Linux and Windows
 - [ ] More languages
 
+## The big goal: many devices, one app
+
+- [ ] Public list of tested printers and scanners
+- [ ] Offer all scanners in the app that the free SANE software supports
+- [ ] Printer descriptions for more devices that understand PostScript, PCL or AirPrint
+- [ ] Simple mode for quick scans and expert mode with all settings
+- [ ] Colour correction, brightness, contrast and removal of dust and scratches
+- [ ] Batch scanning and saved profiles
+- [ ] One common app for Mac, Linux and Windows
+
 ## You can help right now
 
+- [ ] [Report your device](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues/new?template=device.yml), whatever the brand
 - [ ] Test the Linux script with a real printer
 - [ ] Report how it works with the C480, C480FN and C480FW, including the document feeder
 
@@ -111,7 +122,18 @@ Das Ziel ist eine App für alles, wie die alte Samsung-Software, nur besser. Ter
 - [ ] Verlässliche Lösungen für Linux und Windows
 - [ ] Weitere Sprachen
 
+### Das grosse Ziel: viele Geräte, eine App
+
+- [ ] Öffentliche Liste der getesteten Drucker und Scanner
+- [ ] Alle Scanner in der App anbieten, die die freie Software SANE unterstützt
+- [ ] Druckerbeschreibungen für weitere Geräte, die PostScript, PCL oder AirPrint verstehen
+- [ ] Einfacher Modus für schnelle Scans und Expertenmodus mit allen Einstellungen
+- [ ] Farbkorrektur, Helligkeit, Kontrast und Entfernen von Staub und Kratzern
+- [ ] Stapelscan und gespeicherte Profile
+- [ ] Eine gemeinsame App für Mac, Linux und Windows
+
 ### Hier kannst du sofort helfen
 
+- [ ] [Dein Gerät melden](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues/new?template=device.yml), egal von welcher Marke
 - [ ] Linux-Skript mit einem echten Drucker testen
 - [ ] Melden, wie es mit C480, C480FN und C480FW läuft, auch mit dem Einzug

@@ -58,6 +58,12 @@ linux/install.sh
 
 The goal is a solution on Linux and Windows that you can rely on every day. Do you use one of these systems and have the printer? [Your test result](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues) helps a lot.
 
+## The big goal
+
+This started with one printer. It should become much more: one free app that brings many printers and scanners back to life that their makers no longer support. In the end it should be as complete and easy to use as commercial programs such as VueScan, but open source and with its own design.
+
+**For that we need you.** Do you have an old device, can you test, translate, design or write code? [Here is how to join in](CONTRIBUTING.md). Or simply [report your device](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues/new?template=device.yml).
+
 ## What comes next
 
 Next up is version 1.1 with a preview in the app. After that come finding the printer automatically and printing right from the app. See the [to-do list by version](ROADMAP.md).
@@ -100,7 +106,7 @@ Delete the app from the Applications folder and remove the printer in **System S
 
 Own code: [MIT](LICENSE). Bundled programs: [THIRD-PARTY.md](THIRD-PARTY.md).
 
-An unofficial project by OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocbm.work). Not affiliated with Samsung or HP. Samsung and Xpress are trademarks of their owners. No warranty.
+An unofficial project by OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocbm.work). Not affiliated with Samsung or HP. Not affiliated with Hamrick Software (VueScan) either. All brand names belong to their owners. No warranty.
 
 ---
 
@@ -156,6 +162,12 @@ Die App und das Installationspaket sind für den Mac. So sieht es auf anderen Sy
 
 Das Ziel ist eine Lösung für Linux und Windows, auf die du dich im Alltag verlassen kannst. Nutzt du eines dieser Systeme und hast den Drucker? [Dein Testergebnis](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues) hilft sehr.
 
+### Das grosse Ziel
+
+Angefangen hat es mit einem Drucker. Daraus soll viel mehr werden: eine kostenlose App, die viele Drucker und Scanner wieder zum Laufen bringt, die der Hersteller nicht mehr unterstützt. Am Ende soll sie so umfassend und einfach sein wie kommerzielle Programme, etwa VueScan, aber quelloffen und mit eigener Gestaltung.
+
+**Dafür brauchen wir dich.** Hast du ein altes Gerät, kannst du testen, übersetzen, gestalten oder programmieren? [So machst du mit](CONTRIBUTING.md#deutsch). Oder [melde einfach dein Gerät](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues/new?template=device.yml).
+
 ### Wie es weitergeht
 
 Als Nächstes kommt Version 1.1 mit einer Vorschau in der App. Danach folgen die automatische Druckersuche und das Drucken direkt aus der App. Siehe [To-do-Liste nach Versionen](ROADMAP.md#deutsch).
@@ -180,4 +192,4 @@ Lösche die App aus dem Ordner «Programme» und entferne den Drucker unter **Sy
 
 Eigener Code: [MIT](LICENSE). Mitgelieferte Programme: [THIRD-PARTY.md](THIRD-PARTY.md). Die App sammelt keine Daten und verbindet sich nur mit deinem Drucker.
 
-Inoffizielles Projekt von OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocbm.work). Keine Verbindung zu Samsung oder HP. Samsung und Xpress sind Marken ihrer Inhaber. Ohne Gewähr.
+Inoffizielles Projekt von OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocbm.work). Keine Verbindung zu Samsung oder HP. Auch keine Verbindung zu Hamrick Software (VueScan). Alle Markennamen gehören ihren Inhabern. Ohne Gewähr.

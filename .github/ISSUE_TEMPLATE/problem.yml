@@ -1,0 +1,33 @@
+name: Report a problem / Problem melden
+description: Something does not work. / Etwas funktioniert nicht.
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Was ist passiert?
+      description: Please also copy the message shown in the app. / Bitte auch die Meldung aus der App kopieren.
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Printer model / Druckermodell
+      placeholder: Samsung Xpress C480W
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and app version / System und App-Version
+      placeholder: macOS 27.4, app 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection / Verbindung
+      options: ["USB", "Wi-Fi / WLAN"]
+    validations:
+      required: true
