@@ -25,7 +25,7 @@ Tested on one device, a C480W, with macOS 27.4 on a MacBook Air:
 |---|---|---|
 | Colour printing | tested | included, not tested |
 | Scanning from the glass, PDF and JPG | tested | included, not tested |
-| Scanning from the feeder | empty feeder tested, scanning paper not tested | included, not tested |
+| Scanning from a feeder | not tested, the C480W has no feeder | included, not tested |
 
 Other C48x models such as C480, C480FN and C480FW may work, but are not tested. Reports are welcome as an [issue](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/issues).
 
@@ -84,7 +84,7 @@ Getestet an einem Gerät, einem C480W, mit macOS 27.4 auf einem MacBook Air:
 |---|---|---|
 | Farbdruck | getestet | eingebaut, nicht getestet |
 | Scannen vom Glas, PDF und JPG | getestet | eingebaut, nicht getestet |
-| Scannen über den Einzug | leerer Einzug getestet, mit Papier nicht getestet | eingebaut, nicht getestet |
+| Scannen über einen Einzug | nicht getestet, der C480W hat keinen Einzug | eingebaut, nicht getestet |
 
 Andere C48x-Modelle wie C480, C480FN und C480FW könnten funktionieren, sind aber nicht getestet. Rückmeldungen gern als [Issue](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/issues).
 
