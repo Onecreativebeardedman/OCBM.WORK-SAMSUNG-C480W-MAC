@@ -1,6 +1,6 @@
 # Samsung C480W for Mac
 
-**English** · [Deutsch](#deutsch)
+**English** · [Deutsch](#deutsch) · A project by [OCBM.WORK](https://ocbm.work)
 
 Print in colour and scan with the Samsung Xpress C480W on current macOS versions, without the old Samsung drivers.
 
@@ -62,6 +62,8 @@ An unofficial project by OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocb
 ---
 
 ## Deutsch
+
+Ein Projekt von [OCBM.WORK](https://ocbm.work).
 
 Farbig drucken und scannen mit dem Samsung Xpress C480W auf aktuellen macOS-Versionen, ohne die alten Samsung-Treiber.
 
