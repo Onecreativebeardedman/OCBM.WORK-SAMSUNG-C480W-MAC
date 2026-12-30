@@ -14,11 +14,14 @@ This is what is still missing and what could come next. There are no dates, beca
 
 ## Next: more useful every day
 
+The goal is one app for everything, like the old Samsung software, only better.
+
 - [ ] Scan several pages from the glass into one PDF
-- [ ] Preview, crop and rotate before saving
+- [ ] Preview in the app, crop and rotate before saving
+- [ ] Print right from the app
 - [ ] Recognise text, so that PDFs become searchable
 - [ ] Print in greyscale to save colour toner
-- [ ] Find the printer on the Wi-Fi network automatically instead of typing an IP address
+- [ ] Find the printer automatically, by USB and on the Wi-Fi network, instead of typing an IP address
 - [ ] App icon
 
 ## Easier to install
@@ -60,11 +63,14 @@ Das fehlt noch, und das könnte als Nächstes kommen. Termine gibt es keine, den
 
 ### Danach: praktischer im Alltag
 
+Das Ziel ist eine App für alles, wie die alte Samsung-Software, nur besser.
+
 - [ ] Mehrere Seiten vom Glas in ein einziges PDF scannen
-- [ ] Vorschau, Zuschneiden und Drehen vor dem Speichern
+- [ ] Vorschau in der App, Zuschneiden und Drehen vor dem Speichern
+- [ ] Direkt aus der App drucken
 - [ ] Text erkennen, damit PDFs durchsuchbar werden
 - [ ] In Graustufen drucken, um Farbtoner zu sparen
-- [ ] Drucker im WLAN automatisch finden, statt eine IP-Adresse einzutippen
+- [ ] Drucker automatisch finden, über USB und im WLAN, statt eine IP-Adresse einzutippen
 - [ ] App-Symbol
 
 ### Einfacher installieren
