@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>Samsung C480W</title>
+  <welcome file="welcome.html" mime-type="text/html"/>
+  <license file="LICENSE.txt"/>
+  <options customize="never" require-scripts="false" hostArchitectures="arm64"/>
+  <volume-check><allowed-os-versions><os-version min="@MACOS_MIN@"/></allowed-os-versions></volume-check>
+  <domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false"/>
+  <choices-outline><line choice="main"/></choices-outline>
+  <choice id="main" title="Samsung C480W"><pkg-ref id="@ID@"/></choice>
+  <pkg-ref id="@ID@" version="@VERSION@">component.pkg</pkg-ref>
+</installer-gui-script>

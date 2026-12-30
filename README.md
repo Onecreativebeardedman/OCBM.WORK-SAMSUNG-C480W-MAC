@@ -1,0 +1,101 @@
+# Samsung C480W for Mac
+
+**English** · [Deutsch](#deutsch)
+
+Print in colour and scan with the Samsung Xpress C480W on current macOS versions, without the old Samsung drivers.
+
+![App window](docs/app-de.png)
+
+## Install
+
+You need a Mac with an Apple chip and macOS 13 or later.
+
+1. Switch the printer on and connect it by USB.
+2. Download `Samsung-C480W-….pkg` from the [latest release](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/releases/latest) and open it.
+3. macOS blocks the file at first, because the package is not signed with a paid Apple developer certificate. Click “Done”, open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. Only do this if you downloaded the file from this page.
+4. Follow the installer. Afterwards you have the printer **Samsung C480W (USB)** and the app **Samsung C480W** for scanning.
+
+If the printer was not connected during installation, click **Set up printer** in the app.
+
+## What works
+
+Tested on one device, a C480W, with macOS 27.4 on a MacBook Air:
+
+| Function | USB | Wi-Fi |
+|---|---|---|
+| Colour printing | tested | included, not tested |
+| Scanning from the glass, PDF and JPG | tested | included, not tested |
+| Scanning from the feeder | empty feeder tested, scanning paper not tested | included, not tested |
+
+Other C48x models such as C480, C480FN and C480FW may work, but are not tested. Reports are welcome as an [issue](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/issues).
+
+For Wi-Fi, the Mac and the printer must be on the same network. Choose “Wi-Fi” in the app and enter the printer's IP address. The app scans through port 9400 and prints through port 9100.
+
+## How it works
+
+- **Printing:** The printer understands PostScript 3. A small printer description (PPD) is enough, and macOS does the rest. Apple has announced that a future CUPS version will drop PPD files.
+- **Scanning:** The app uses the free [SANE](http://www.sane-project.org/) driver `xerox_mfp`, which is built in.
+- **Important for developers:** Colour scans without JPEG transfer crash the printer firmware, and the printer restarts. SANE must therefore be built with libjpeg. The build script checks this.
+
+The app collects no data. It only connects to your printer.
+
+## Build it yourself
+
+Requires the Xcode Command Line Tools.
+
+```bash
+scripts/build-sane.sh   # SANE, libusb and libjpeg from verified source archives
+scripts/test.sh         # tests without a device
+scripts/build-pkg.sh    # app and installer in dist/
+```
+
+## Uninstall
+
+Delete the app from the Applications folder and remove the printer in **System Settings → Printers & Scanners**.
+
+## Licence
+
+Own code: [MIT](LICENSE). Bundled programs: [THIRD-PARTY.md](THIRD-PARTY.md).
+
+An unofficial project by OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocbm.work). Not affiliated with Samsung or HP. Samsung and Xpress are trademarks of their owners. No warranty.
+
+---
+
+## Deutsch
+
+Farbig drucken und scannen mit dem Samsung Xpress C480W auf aktuellen macOS-Versionen, ohne die alten Samsung-Treiber.
+
+### Installieren
+
+Du brauchst einen Mac mit Apple-Chip und macOS 13 oder neuer.
+
+1. Schalte den Drucker ein und verbinde ihn per USB.
+2. Lade `Samsung-C480W-….pkg` aus der [neusten Version](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/releases/latest) und öffne die Datei.
+3. macOS blockiert die Datei zuerst, weil das Paket nicht mit einem kostenpflichtigen Apple-Entwicklerzertifikat signiert ist. Klicke auf «Fertig», öffne **Systemeinstellungen → Datenschutz & Sicherheit**, scrolle nach unten und wähle **Dennoch öffnen**. Mach das nur, wenn du die Datei von dieser Seite geladen hast.
+4. Folge dem Installationsprogramm. Danach hast du den Drucker **Samsung C480W (USB)** und die App **Samsung C480W** zum Scannen.
+
+War der Drucker bei der Installation nicht verbunden, klicke in der App auf **Drucker einrichten**.
+
+### Was funktioniert
+
+Getestet an einem Gerät, einem C480W, mit macOS 27.4 auf einem MacBook Air:
+
+| Funktion | USB | WLAN |
+|---|---|---|
+| Farbdruck | getestet | eingebaut, nicht getestet |
+| Scannen vom Glas, PDF und JPG | getestet | eingebaut, nicht getestet |
+| Scannen über den Einzug | leerer Einzug getestet, mit Papier nicht getestet | eingebaut, nicht getestet |
+
+Andere C48x-Modelle wie C480, C480FN und C480FW könnten funktionieren, sind aber nicht getestet. Rückmeldungen gern als [Issue](https://github.com/Onecreativebeardedman/SAMSUNG-C480W-MAC/issues).
+
+Für WLAN müssen Mac und Drucker im selben Netz sein. Wähle in der App «WLAN» und gib die IP-Adresse des Druckers ein. Die App scannt über Port 9400 und druckt über Port 9100.
+
+### Entfernen
+
+Lösche die App aus dem Ordner «Programme» und entferne den Drucker unter **Systemeinstellungen → Drucker & Scanner**.
+
+### Lizenz
+
+Eigener Code: [MIT](LICENSE). Mitgelieferte Programme: [THIRD-PARTY.md](THIRD-PARTY.md). Die App sammelt keine Daten und verbindet sich nur mit deinem Drucker.
+
+Inoffizielles Projekt von OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocbm.work). Keine Verbindung zu Samsung oder HP. Samsung und Xpress sind Marken ihrer Inhaber. Ohne Gewähr.

@@ -1,0 +1,10 @@
+#!/bin/bash
+# Adds the colour printer when it is connected. Never fails the installation:
+# the button "Set up printer" in the app does the same later.
+PPD="/Applications/Samsung C480W.app/Contents/Resources/Samsung_C480W.ppd"
+URI="$(/usr/sbin/lpinfo -v 2>/dev/null | /usr/bin/awk '$2 ~ /^usb:\/\/Samsung\/C48x/ {print $2; exit}')"
+if [ -n "$URI" ]; then
+  /usr/sbin/lpadmin -p Samsung_C480W_USB -E -v "$URI" -P "$PPD" \
+    -D "Samsung C480W (USB)" -o printer-is-shared=false || true
+fi
+exit 0
