@@ -6,6 +6,11 @@ Print in colour and scan with the Samsung Xpress C480W on current macOS versions
 
 ![App window](docs/app-de.png)
 
+## Team
+
+- **OneCreativeBeardedMan:** idea, tests with the real printer, design
+- **Barto:** programming and documentation. Barto is an AI assistant (Claude by Anthropic), not a person
+
 ## Why this exists
 
 Hi, nice to have you here! My Samsung C480W still prints and scans perfectly well. Only the drivers became outdated, and suddenly it was no longer usable with my Mac. Throwing away a working printer for that? No thanks.
@@ -93,11 +98,6 @@ I am the person behind OneCreativeBeardedMan, from the canton of Zug in Switzerl
 - Software and tools: [ocbm.work](https://ocbm.work)
 - Books, music and design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
 
-## Team
-
-- **OneCreativeBeardedMan:** idea, tests with the real printer, design
-- **Barto:** programming and documentation. Barto is an AI assistant (Claude by Anthropic), not a person
-
 ## Uninstall
 
 Delete the app from the Applications folder and remove the printer in **System Settings → Printers & Scanners**.
@@ -115,6 +115,11 @@ An unofficial project by OCBM – OneCreativeBeardedMan, [ocbm.work](https://ocb
 Ein Projekt von [OCBM.WORK](https://ocbm.work).
 
 Farbig drucken und scannen mit dem Samsung Xpress C480W auf aktuellen macOS-Versionen, ohne die alten Samsung-Treiber.
+
+### Team
+
+- **OneCreativeBeardedMan:** Idee, Tests am echten Drucker, Gestaltung
+- **Barto:** Programmierung und Dokumentation. Barto ist ein KI-Assistent (Claude von Anthropic), kein Mensch
 
 ### Warum es das gibt
 
@@ -178,11 +183,6 @@ Ich bin der Mensch hinter OneCreativeBeardedMan, aus dem Kanton Zug in der Schwe
 
 - Software und Werkzeuge: [ocbm.work](https://ocbm.work)
 - Bücher, Musik und Design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
-
-### Team
-
-- **OneCreativeBeardedMan:** Idee, Tests am echten Drucker, Gestaltung
-- **Barto:** Programmierung und Dokumentation. Barto ist ein KI-Assistent (Claude von Anthropic), kein Mensch
 
 ### Entfernen
 
