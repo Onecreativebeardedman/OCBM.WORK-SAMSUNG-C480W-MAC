@@ -39,6 +39,25 @@ Other C48x models such as C480, C480FN and C480FW may work, but are not tested. 
 
 For Wi-Fi, the Mac and the printer must be on the same network. Choose “Wi-Fi” in the app and enter the printer's IP address. The app scans through port 9400 and prints through port 9100.
 
+## Linux and Windows
+
+The app and the installer are for the Mac. This is the situation on other systems:
+
+| System | Solution | Status |
+|---|---|---|
+| Linux | Script in this project: colour printer with our printer description, scanning with SANE and the app “Document Scanner” | experimental, not yet tested with a real printer |
+| Windows | Original driver from [HP](https://support.hp.com/us-en/product/details/hp/16462546/), which took over support for Samsung printers | not part of this project, not tested by us |
+
+**Linux** (Debian, Ubuntu, Fedora, Arch and relatives): connect the printer by USB, then run
+
+```bash
+git clone https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC.git
+cd OCBM.WORK-SAMSUNG-C480W-MAC
+linux/install.sh
+```
+
+The goal is a solution on Linux and Windows that you can rely on every day. Do you use one of these systems and have the printer? [Your test result](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues) helps a lot.
+
 ## How it works
 
 - **Printing:** The printer understands PostScript 3. A small printer description (PPD) is enough, and macOS does the rest. Apple has announced that a future CUPS version will drop PPD files.
@@ -114,6 +133,19 @@ Getestet an einem Gerät, einem C480W, mit macOS 27.4 auf einem MacBook Air:
 Andere C48x-Modelle wie C480, C480FN und C480FW könnten funktionieren, sind aber nicht getestet. Rückmeldungen gern als [Issue](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues).
 
 Für WLAN müssen Mac und Drucker im selben Netz sein. Wähle in der App «WLAN» und gib die IP-Adresse des Druckers ein. Die App scannt über Port 9400 und druckt über Port 9100.
+
+### Linux und Windows
+
+Die App und das Installationspaket sind für den Mac. So sieht es auf anderen Systemen aus:
+
+| System | Lösung | Stand |
+|---|---|---|
+| Linux | Skript in diesem Projekt: Farbdrucker mit unserer Druckerbeschreibung, Scannen mit SANE und der App «Dokumentenscanner» | Versuch, noch nicht mit einem echten Drucker getestet |
+| Windows | Originaltreiber von [HP](https://support.hp.com/us-en/product/details/hp/16462546/), das die Betreuung der Samsung-Drucker übernommen hat | nicht Teil dieses Projekts, von uns nicht getestet |
+
+**Linux** (Debian, Ubuntu, Fedora, Arch und Verwandte): Verbinde den Drucker per USB und führe die drei Befehle aus dem englischen Abschnitt [Linux and Windows](#linux-and-windows) aus.
+
+Das Ziel ist eine Lösung für Linux und Windows, auf die du dich im Alltag verlassen kannst. Nutzt du eines dieser Systeme und hast den Drucker? [Dein Testergebnis](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues) hilft sehr.
 
 ### Über mich
 
