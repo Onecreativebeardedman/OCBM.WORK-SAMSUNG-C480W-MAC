@@ -58,6 +58,10 @@ linux/install.sh
 
 The goal is a solution on Linux and Windows that you can rely on every day. Do you use one of these systems and have the printer? [Your test result](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues) helps a lot.
 
+## What comes next
+
+Multi-page PDFs, preview, text recognition and more: see the [to-do list](ROADMAP.md).
+
 ## How it works
 
 - **Printing:** The printer understands PostScript 3. A small printer description (PPD) is enough, and macOS does the rest. Apple has announced that a future CUPS version will drop PPD files.
@@ -146,6 +150,10 @@ Die App und das Installationspaket sind für den Mac. So sieht es auf anderen Sy
 **Linux** (Debian, Ubuntu, Fedora, Arch und Verwandte): Verbinde den Drucker per USB und führe die drei Befehle aus dem englischen Abschnitt [Linux and Windows](#linux-and-windows) aus.
 
 Das Ziel ist eine Lösung für Linux und Windows, auf die du dich im Alltag verlassen kannst. Nutzt du eines dieser Systeme und hast den Drucker? [Dein Testergebnis](https://github.com/Onecreativebeardedman/OCBM.WORK-SAMSUNG-C480W-MAC/issues) hilft sehr.
+
+### Wie es weitergeht
+
+Mehrseitige PDFs, Vorschau, Texterkennung und mehr: siehe [To-do-Liste](ROADMAP.md#deutsch).
 
 ### Über mich
 
