@@ -60,7 +60,7 @@ The goal is a solution on Linux and Windows that you can rely on every day. Do y
 
 ## What comes next
 
-Multi-page PDFs, preview, text recognition and more: see the [to-do list](ROADMAP.md).
+Next up is version 1.1 with a preview in the app. After that come finding the printer automatically and printing right from the app. See the [to-do list by version](ROADMAP.md).
 
 ## How it works
 
@@ -86,6 +86,11 @@ I am the person behind OneCreativeBeardedMan, from the canton of Zug in Switzerl
 
 - Software and tools: [ocbm.work](https://ocbm.work)
 - Books, music and design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
+
+## Team
+
+- **OneCreativeBeardedMan:** idea, tests with the real printer, design
+- **Barto:** programming and documentation. Barto is an AI assistant (Claude by Anthropic), not a person
 
 ## Uninstall
 
@@ -153,7 +158,7 @@ Das Ziel ist eine Lösung für Linux und Windows, auf die du dich im Alltag verl
 
 ### Wie es weitergeht
 
-Mehrseitige PDFs, Vorschau, Texterkennung und mehr: siehe [To-do-Liste](ROADMAP.md#deutsch).
+Als Nächstes kommt Version 1.1 mit einer Vorschau in der App. Danach folgen die automatische Druckersuche und das Drucken direkt aus der App. Siehe [To-do-Liste nach Versionen](ROADMAP.md#deutsch).
 
 ### Über mich
 
@@ -161,6 +166,11 @@ Ich bin der Mensch hinter OneCreativeBeardedMan, aus dem Kanton Zug in der Schwe
 
 - Software und Werkzeuge: [ocbm.work](https://ocbm.work)
 - Bücher, Musik und Design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
+
+### Team
+
+- **OneCreativeBeardedMan:** Idee, Tests am echten Drucker, Gestaltung
+- **Barto:** Programmierung und Dokumentation. Barto ist ein KI-Assistent (Claude von Anthropic), kein Mensch
 
 ### Entfernen
 
